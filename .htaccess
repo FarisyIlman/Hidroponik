@@ -1,0 +1,14 @@
+# Turn off output buffering
+php_flag output_buffering off
+
+# Disable PHP errors from being displayed in output
+php_flag display_errors off
+php_flag log_errors on
+
+# Set character encoding
+AddDefaultCharset UTF-8
+
+# CORS headers
+Header always set Access-Control-Allow-Origin "*"
+Header always set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+Header always set Access-Control-Allow-Headers "Content-Type"

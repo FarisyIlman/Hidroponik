@@ -1,0 +1,9 @@
+# wokwi.toml
+[wokwi]
+version = 1
+firmware = "main.ino"
+elf = "build/firmware.elf"
+
+[[parts]]
+type = "board"
+name = "esp32-devkit-v1"
